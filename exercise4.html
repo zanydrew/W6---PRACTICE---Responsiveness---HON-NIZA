@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercise 4: Media and Clamp Functions</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            text-align: center;
+        }
+
+        .content-media {
+            display: inline-block;
+            padding: 15px;
+            border: 1px solid #999;
+            font-size: 1.5em;
+            font-weight: bold;
+            margin-bottom: 50px;
+        }
+
+        .content-media .big {
+            display: none;
+        }
+
+        .content-media .small {
+            display: inline;
+            background-color: #f44336;
+            color: white;
+            padding: 5px;
+            border-radius: 4px;
+        }
+
+        @media only screen and (min-width: 500px) {
+            .content-media .small {
+                display: none;
+            }
+            
+            .content-media .big {
+                display: inline;
+                background-color: #4CAF50;
+                color: white;
+                padding: 5px;
+                border-radius: 4px;
+            }
+        }
+
+        .content-clamp {
+            background-color: yellowgreen;
+            height: 300px;
+            margin: 0 auto; 
+            box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.2);
+            padding: 20px;
+            color: #333;
+            text-align: center;
+        }
+
+        .content-clamp {
+            width: clamp(300px, 80%, 800px); 
+        }
+
+        h2 {
+            text-align: left;
+            border-bottom: 2px solid #ccc;
+            padding-bottom: 5px;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="wrapper">
+        <div class="content-media">
+            <span class="small">I'M SMALL 🥺</span>
+            <span class="big">I'M BIG 😎</span>
+        </div>
+    </div>
+    
+
+    <br>
+    <div class="wrapper">
+        <div class="content-clamp">
+        </div>
+    </div>
+    
+
+</body>
+</html>

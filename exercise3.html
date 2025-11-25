@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercise 3: Responsive Flex Layout - Visual Match</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f4f9;
+        }
+
+        header, footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 40px 50px; 
+            font-size: 1.5em;
+            margin: 0 auto;
+            max-width: 1200px; 
+        }
+        
+        .content-container {
+            display: flex;
+            min-height: 200px; 
+            max-width: 1200px;
+            margin: 0 auto;
+            flex-direction: row;
+        }
+
+        .content, .sidebar {
+            padding: 30px;
+            margin: 20px 0; 
+            text-align: center;
+            border-radius: 2px;
+            min-height: 150px; 
+            box-sizing: border-box;
+        }
+
+        .content {
+            background-color: #ffffff;
+            border: 1px solid #ddd;
+            flex: 3; 
+            margin-right: 15px;
+        }
+
+        .sidebar {
+            background-color: #ccc;
+            border: 1px solid #999;
+            flex: 1; 
+        }
+
+        @media (max-width: 899px) {
+            header, footer {
+                padding: 25px 30px; 
+            }
+            .content-container {
+                flex-direction: column; 
+            }
+            .content, .sidebar {
+                flex: 1 1 100%;
+                margin: 10px 20px;
+            }
+        }
+
+    </style>
+</head>
+<body>
+
+    <header>
+        <div>Responsive Header</div>
+    </header>
+
+    <div class="content-container">
+        <section class="content">
+            Main Content
+        </section>
+
+        <aside class="sidebar">
+            Sidebar
+        </aside>
+    </div>
+
+    <footer>
+        <div>Footer</div>
+    </footer>
+
+</body>
+</html>
